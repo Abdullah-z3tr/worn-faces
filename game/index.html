@@ -1,0 +1,35 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>وجوه مستعارة</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud" class="hide"><div id="dot"></div><div id="tip"></div><div id="use" class="hide"><b class="k">E</b>غيّر القناة<b class="k" style="margin-inline-start:16px">Q</b>طفّي أو شغّل</div><div id="act" class="hide"><b class="k">E</b><span id="actt"></span></div><div id="msg" role="status"></div><div id="pips" class="hide"></div><div id="goal"></div></div>
+<div id="fade"></div><div id="dayname"></div>
+<div id="talk" class="hide"><div id="who"></div><div id="line" aria-live="polite"></div><div id="opts"></div><button id="more"><b class="k">E</b>كمّل</button></div>
+<div id="film" class="hide"></div><div id="exam" class="hide"><canvas width="640" height="440"></canvas></div><div id="card" class="hide" role="dialog"><div></div></div>
+<div id="sets" class="hide" role="dialog" aria-label="الإعدادات"><div><h2 class="cut" data-t="الإعدادات">الإعدادات</h2><div id="tabs"></div><div id="rows"></div><div id="keys" class="hide"><span><b class="k">W A S D</b>تمشي</span><span><b class="k">الماوس</b>تلتفت</span><span><b class="k">Shift</b>تسرع</span><span><b class="k">E</b>تفتح وتكلّم</span><span><b class="k">1 و 2</b>تختار الرد</span><span><b class="k">Esc</b>توقف</span></div><div class="end"><button id="full">ملء الشاشة</button><button id="setx">تم</button></div></div></div>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="rough" x="-3%" y="-12%" width="106%" height="124%"><feTurbulence type="fractalNoise" baseFrequency=".045 .05" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="bent" x="-4%" y="-10%" width="108%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="worn" x="-4%" y="-10%" width="108%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".30 .42" numOctaves="2" seed="21"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 9 0 0 -1.9"/><feComposite in="d" operator="in"/></filter></svg>
+<div id="deco" aria-hidden="true"><div id="eyes" class="side"></div><div id="mouths" class="side"></div></div>
+<div id="menu"><h1><canvas id="title" width="1120" height="520" role="img" aria-label="وجوه مستعارة"></canvas></h1>
+<div id="glass" aria-hidden="true"><div id="in"><canvas id="view"></canvas></div><img id="ring" src="menu/glass.webp" alt=""></div>
+<p id="wait" role="status"></p>
+<div id="start"><button id="play">لعبة جديدة</button><button id="cont">إكمال</button><button class="sets">الإعدادات</button><button id="album">المجموعة</button><button id="quit">خروج</button></div>
+<button id="mine" class="hide">شقتي</button></div>
+<div id="coll" class="hide" role="dialog" aria-label="المجموعة"><div><h2 class="cut" data-t="المجموعة">المجموعة</h2><p>اللي دقّوا بابك</p><div id="faces"></div><p>النهايات</p><div id="ends"></div><button id="collx">رجوع</button></div></div>
+<div id="bye" class="hide"><p>تقدر تقفل الصفحة الحين.</p><button id="byex">رجوع</button></div>
+<div id="pause" class="hide"><h2 class="cut" data-t="وقفة">وقفة</h2><p id="pgoal"></p><p id="psave" class="hide">تقدمك ينحفظ أول بأول</p><button id="go">أكمل</button><button id="swap">بدّل النسخة</button><button id="how">القواعد</button><button class="sets">الإعدادات</button><button id="home">القائمة</button></div>
+<script src="lib/three.js"></script>
+<script src="news.js"></script>
+<script src="tv.js"></script>
+<script src="light.js"></script>
+<script src="paint.js"></script>
+<script src="walk.js"></script>
+<script src="sound.js"></script>
+<script src="people.js"></script>
+<script src="photos.js"></script>
+<script src="story.js"></script>
+<script src="rules.js"></script>
+<script src="talk.js"></script>
+<script src="street.js"></script>
+<script src="film.js"></script>
+<script src="play.js"></script>
+<script src="menu.js"></script>
+</body></html>

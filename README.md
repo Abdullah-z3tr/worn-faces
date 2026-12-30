@@ -1,0 +1,95 @@
+<div align="center">
+
+# Worn Faces · وجوه مستعارة
+
+**A quiet first-person horror game that runs in your browser.**
+Seven nights, one apartment, and a knock at the door.
+
+### [▶ Play now](https://worn-faces.vercel.app)
+
+![Main menu](screenshots/menu.jpg)
+
+</div>
+
+## The story
+
+A dust storm has shut the city in. Something came up with it, and it has learned to wear people's faces.
+
+They call it **the Dakheel** (دخيل, "the intruder"). It knocks like a neighbour, it talks like a neighbour, and it has a good reason to be out there. So does everyone else.
+
+You look through the peephole. You ask your questions. Then you decide who sleeps in your home.
+
+![Through the peephole](screenshots/peephole.jpg)
+
+## How it plays
+
+- **At night, someone knocks.** Look, talk, then let him in or send him away. The peephole never tells you what he is.
+- **In the morning, watch the news.** From the second day, each broadcast gives you one new sign to look for.
+- **By day, examine your guests.** Every check costs energy, and you only have a few. A sign is a hint, not proof: an innocent man may have it too.
+- **Trust your judgement.** You can throw a guest out after checking him, but the game will not tell you if you were right.
+- **Keep the intruders out.** Two intruders under your roof means someone will not wake up. And never be left alone.
+
+Survive the seventh night and the ending is built from the choices you made. There are four of them.
+
+There are no jump scares and no sudden loud noises.
+
+## Inside the apartment
+
+Every room has its own colour, and the light changes from morning to night.
+
+| | |
+|:---:|:---:|
+| ![Living room at dusk](screenshots/living-room-dusk.jpg) | ![Living room at night](screenshots/living-room-night.jpg) |
+| Living room, dusk | Living room, night |
+| ![Bedroom in the morning](screenshots/bedroom-morning.jpg) | ![Bedroom at night](screenshots/bedroom-night.jpg) |
+| Bedroom, morning | Bedroom, night |
+| ![Kitchen](screenshots/kitchen.jpg) | ![Corridor](screenshots/corridor.jpg) |
+| Kitchen | Corridor |
+
+## Controls
+
+| Key | Action |
+|---|---|
+| `W` `A` `S` `D` | Walk |
+| Mouse | Look around |
+| `Shift` | Walk faster |
+| `E` | Open, talk, look through the peephole |
+| `1` / `2` | Choose an answer |
+| `Tab` | Remind me what to do |
+| `Esc` | Pause, rules, settings |
+
+Play on a computer with a keyboard, a mouse and headphones. All in-game text is in Arabic. Progress is saved in your browser.
+
+## Run it on your computer
+
+There is nothing to install or build. Serve the `game` folder with any static server:
+
+```bash
+git clone https://github.com/Abdullah-z3tr/worn-faces.git
+cd worn-faces
+python -m http.server 8080 --directory game
+```
+
+Then open `http://localhost:8080`.
+
+## Built with
+
+Plain JavaScript and [three.js](https://threejs.org), with rooms and light baked in Blender. Sounds are cut from real recordings. See [CREDITS.md](CREDITS.md).
+
+Inspired by *No, I'm not a Human*. This is an independent fan-made project with its own story, characters and art, and it is not affiliated with that game or its makers.
+
+---
+
+<div dir="rtl">
+
+## بالعربي
+
+**وجوه مستعارة** لعبة رعب نفسي هادية تشتغل من المتصفح. عاصفة غبار حابستك في شقتك سبع ليالي، وكل ليلة أحد يدق بابك. بعضهم ناس، وبعضهم «دخيل» لابس وجه إنسان.
+
+شوف من العين السحرية، واسأل، وقرر مين يدخل. الصبح تابع الأخبار عشان تعرف العلامات، وافحص ضيوفك قبل ما يجي الليل. النهاية تنبني من قراراتك.
+
+بدون قفزات مفاجئة ولا أصوات عالية. العبها من الكمبيوتر، والسماعة أحسن.
+
+**[العب الحين](https://worn-faces.vercel.app)**
+
+</div>
