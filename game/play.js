@@ -38,7 +38,7 @@ window.GAME = (function () {
   var BED = [-5.6, 5.75], DOOR = [.6, 0], SCREEN = [3.13, 3.9, 1.3], CHAIR = [3.65, .5];
 
   /* ---- keeping the game */
-  /* ?door=salem on the owner's own machine: straight to that man's knock, and the saved game is left alone */
+  /* ?door=salem on a local copy only: straight to that man's knock, and the saved game is left alone */
   var TRY = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && (location.search.match(/[?&]door=([a-z]+)/) || [])[1]; if (!Y[TRY]) TRY = null;
   function keep() { if (TRY) return; try { localStorage[SAVE] = JSON.stringify(S); } catch (e) {} }
   function saved() { if (TRY) return null; try { var q = JSON.parse(localStorage[SAVE]); return q && q.v === 2 && q.things ? q : null; } catch (e) { return null; } }
