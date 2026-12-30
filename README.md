@@ -44,7 +44,18 @@ Every room has its own colour, and the light changes from morning to night.
 | ![Bedroom in the morning](screenshots/bedroom-morning.jpg) | ![Bedroom at night](screenshots/bedroom-night.jpg) |
 | Bedroom, morning | Bedroom, night |
 | ![Kitchen](screenshots/kitchen.jpg) | ![Corridor](screenshots/corridor.jpg) |
-| Kitchen | Corridor |
+| Kitchen, afternoon | Corridor, dusk |
+| ![Living room in the morning](screenshots/living-room-morning.jpg) | ![Kitchen at dusk](screenshots/kitchen-dusk.jpg) |
+| Living room, morning | Kitchen, dusk |
+
+### After dark
+
+| | |
+|:---:|:---:|
+| ![The front door](screenshots/front-door.jpg) | ![The boarded door](screenshots/boarded-door.jpg) |
+| The door they knock on | The door you boarded up |
+| ![Last light through the boards](screenshots/last-light.jpg) | ![The desk at night](screenshots/desk-at-night.jpg) |
+| The last light of the day | The laptop you left open |
 
 ## Controls
 
