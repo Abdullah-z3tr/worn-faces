@@ -27,13 +27,13 @@ Twelve men, twelve stories, and a new order every game.
 
 | | | |
 |:---:|:---:|:---:|
-| ![Salem at the door](screenshots/faces/salem.jpg) | ![Rayan at the door](screenshots/faces/rayan.jpg) | ![Faris at the door](screenshots/faces/faris.jpg) |
+| <img src="screenshots/faces/salem.jpg" alt="Salem at the door" width="250"> | <img src="screenshots/faces/rayan.jpg" alt="Rayan at the door" width="250"> | <img src="screenshots/faces/faris.jpg" alt="Faris at the door" width="250"> |
 | **Salem**, night bus driver | **Rayan**, delivery rider | **Faris**, railway worker |
-| ![Nader at the door](screenshots/faces/nader.jpg) | ![Mazen at the door](screenshots/faces/mazen.jpg) | ![Tariq at the door](screenshots/faces/tariq.jpg) |
+| <img src="screenshots/faces/nader.jpg" alt="Nader at the door" width="250"> | <img src="screenshots/faces/mazen.jpg" alt="Mazen at the door" width="250"> | <img src="screenshots/faces/tariq.jpg" alt="Tariq at the door" width="250"> |
 | **Nader**, emergency doctor | **Mazen**, digger | **Tariq**, photographer |
-| ![Adel at the door](screenshots/faces/adel.jpg) | ![Yousef at the door](screenshots/faces/yousef.jpg) | ![Hani at the door](screenshots/faces/hani.jpg) |
+| <img src="screenshots/faces/adel.jpg" alt="Adel at the door" width="250"> | <img src="screenshots/faces/yousef.jpg" alt="Yousef at the door" width="250"> | <img src="screenshots/faces/hani.jpg" alt="Hani at the door" width="250"> |
 | **Adel**, house painter | **Yousef**, building guard | **Hani**, emergency committee |
-| ![Zaki at the door](screenshots/faces/zaki.jpg) | ![Idris at the door](screenshots/faces/idris.jpg) | ![Wael at the door](screenshots/faces/wael.jpg) |
+| <img src="screenshots/faces/zaki.jpg" alt="Zaki at the door" width="250"> | <img src="screenshots/faces/idris.jpg" alt="Idris at the door" width="250"> | <img src="screenshots/faces/wael.jpg" alt="Wael at the door" width="250"> |
 | **Zaki**, piano tuner | **Idris**, museum taxidermist | **Wael**, shadow puppeteer |
 
 ## How it plays
@@ -52,9 +52,9 @@ There are no jump scares and no sudden loud noises.
 
 | | | |
 |:---:|:---:|:---:|
-| ![Nader's eyes](screenshots/closer/eyes.jpg) | ![Tariq's teeth](screenshots/closer/teeth.jpg) | ![Mazen's nails](screenshots/closer/nails.jpg) |
+| <img src="screenshots/closer/eyes.jpg" alt="Nader's eyes" width="250"> | <img src="screenshots/closer/teeth.jpg" alt="Tariq's teeth" width="250"> | <img src="screenshots/closer/nails.jpg" alt="Mazen's nails" width="250"> |
 | Nader's eyes | Tariq's teeth | Mazen's nails |
-| ![Behind Adel's ear](screenshots/closer/ear.jpg) | ![Yousef's palm](screenshots/closer/palm.jpg) | ![Adel's eyes](screenshots/closer/bandage.jpg) |
+| <img src="screenshots/closer/ear.jpg" alt="Behind Adel's ear" width="250"> | <img src="screenshots/closer/palm.jpg" alt="Yousef's palm" width="250"> | <img src="screenshots/closer/bandage.jpg" alt="Adel's eyes" width="250"> |
 | Behind Adel's ear | Yousef's palm | Adel's eyes |
 
 ## Once they are inside
