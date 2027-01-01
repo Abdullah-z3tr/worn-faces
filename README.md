@@ -48,36 +48,16 @@ Survive the seventh night and the ending is built from the choices you made. The
 
 There are no jump scares and no sudden loud noises.
 
-### A closer look
-
-| | | |
-|:---:|:---:|:---:|
-| <img src="screenshots/closer/eyes.jpg" alt="Nader's eyes" width="250"> | <img src="screenshots/closer/teeth.jpg" alt="Tariq's teeth" width="250"> | <img src="screenshots/closer/nails.jpg" alt="Mazen's nails" width="250"> |
-| Nader's eyes | Tariq's teeth | Mazen's nails |
-| <img src="screenshots/closer/ear.jpg" alt="Behind Adel's ear" width="250"> | <img src="screenshots/closer/palm.jpg" alt="Yousef's palm" width="250"> | <img src="screenshots/closer/bandage.jpg" alt="Adel's eyes" width="250"> |
-| Behind Adel's ear | Yousef's palm | Adel's eyes |
-
 ## Once they are inside
 
 | | |
 |:---:|:---:|
-| ![Three guests in the living room](screenshots/guests/living-room-full.jpg) | ![Hani and Salem](screenshots/guests/hani-and-salem.jpg) |
-| Three guests, one sofa | Hani never stops smiling |
-| ![Adel and Wael by the boarded window](screenshots/guests/by-the-window.jpg) | ![Talking to Adel](screenshots/guests/adel-bedroom.jpg) |
-| Adel and Wael in your bedroom | Talking to Adel |
-| ![Nader and Idris in the kitchen](screenshots/guests/kitchen-table.jpg) | ![Mazen and Faris in the corridor](screenshots/guests/corridor-guests.jpg) |
-| Nader and Idris at your table | Mazen and Faris in the corridor |
-| ![Rayan on the floor](screenshots/guests/rayan-floor.jpg) | ![Zaki on the sofa](screenshots/guests/zaki-sofa.jpg) |
-| Rayan keeps near the door | Zaki, listening to the house |
-
-### When the lights go down
-
-| | |
-|:---:|:---:|
-| ![A guest standing in the dark](screenshots/guests/standing-in-the-dark.jpg) | ![Someone at the fridge at night](screenshots/guests/someone-at-the-fridge.jpg) |
-| Not everyone is asleep | Someone is in the kitchen |
-| ![Yousef by the boarded door](screenshots/guests/yousef-at-the-boarded-door.jpg) | ![A tall man at the door before dawn](screenshots/guests/before-dawn.jpg) |
-| Yousef, by the door you boarded up | He asks if you are alone |
+| ![Hani and Salem](screenshots/guests/hani-and-salem.jpg) | ![Mazen and Faris in the corridor](screenshots/guests/corridor-guests.jpg) |
+| Hani never stops smiling | Mazen and Faris in the corridor |
+| ![A guest standing in the dark](screenshots/guests/standing-in-the-dark.jpg) | ![Yousef by the boarded door](screenshots/guests/yousef-at-the-boarded-door.jpg) |
+| Not everyone is asleep | Yousef, by the boarded door |
+| ![Nader's eyes](screenshots/closer/eyes.jpg) | ![Tariq's teeth](screenshots/closer/teeth.jpg) |
+| Look into his eyes | Ask him to open his mouth |
 
 ## Inside the apartment
 
